@@ -1,7 +1,7 @@
 Hello, my name is Vang. 
 
 I am interested in learning new concepts, skills, and practices. Currently, I have extensive experience in Python and have a good foundation in Java. 
-I am strategic in my problem-solving skillsand provide useful insights when collaborating with team members. I'm looking forward to getting opportunities in DevOps and learning more about the IT field. 
+I am strategic in my problem-solving skills and provide useful insights when collaborating with team members. I'm looking forward to getting opportunities in DevOps and learning more about the IT field. 
 
 <!--
 **vangthao-1102/vangthao-1102** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
